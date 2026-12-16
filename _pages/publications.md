@@ -9,13 +9,13 @@ permalink: /publications
 
 # 📝 Publications 
 ## 2026
-- Chunyang Li, Xiuwen Yi, Shumeng Bai, Chengjie Guo, Zheyi Pan, **Zhichao Huang**, et al. Towards Semantic Alignment: Intent-aware Meta Learning for Urban Fields Recommendation. In ECML-PKDD, 2026. <a href=""><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+- Chunyang Li, Xiuwen Yi, Shumeng Bai, Chengjie Guo, Zheyi Pan, **Zhichao Huang**, et al. Towards Semantic Alignment: Intent-aware Meta Learning for Urban Fields Recommendation. In ECML-PKDD, 2026. <a href="https://link.springer.com/chapter/10.1007/978-3-032-37682-4_7"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
 
-- Yunlong Xing, Shengbin Huang, **Zhichao Huang**, Jinzhou Cao, Xiuqiang He, Bowen Zhang, Genan Dai. DASH: Disaster-Aware Social-Semantic Enhanced Hypergraph Convolution Network for Human Mobility Forecasting. ACM Transactions on Intelligent Systems and Technology, 2026. <a href=""><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+- Yunlong Xing, Shengbin Huang, **Zhichao Huang**, Jinzhou Cao, Xiuqiang He, Bowen Zhang, Genan Dai. DASH: Disaster-Aware Social-Semantic Enhanced Hypergraph Convolution Network for Human Mobility Forecasting. ACM Transactions on Intelligent Systems and Technology, 2026. <a href="https://dl.acm.org/doi/abs/10.1145/3821530"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
 
-- Chunyang Li, Zheyi Pan, **Zhichao Huang**📧, et al. MetaFS: A Meta-Learning Framework for Efficient Wrapper Feature Selection. In ICIC, 2026. <a href=""><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+- Chunyang Li, Zheyi Pan, **Zhichao Huang**📧, et al. MetaFS: A Meta-Learning Framework for Efficient Wrapper Feature Selection. In ICIC, 2026. <a href="https://link.springer.com/chapter/10.1007/978-981-92-3551-3_2"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
 
-- Chunyang Li, **Zhichao Huang**📧, Xubo Qin📧. A Pointwise Method for Search Result Diversification via Intent Matching. In IJCNN, 2026. <a href=""><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+- Chunyang Li, **Zhichao Huang**📧, Xubo Qin📧. A Pointwise Method for Search Result Diversification via Intent Matching. In IJCNN, 2026. <a href="https://doi.org/10.1109/ijcnn69854.2026.11730024"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
 
 - Jinjin Guo, Yexin Li, **Zhichao Huang**, et al. Spectral Disentanglement and Enhancement: A Dual-domain Contrastive Framework for Representation Learning. In WWW, 2026. <a href="https://dl.acm.org/doi/abs/10.1145/3774904.3792528"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
 
@@ -31,7 +31,7 @@ permalink: /publications
 ## 2024
 - Bowen Zhang, Daijun Ding, **Zhichao Huang**, Ang Li, Yangyang Li, Baoquan Zhang, and Hu Huang. Knowledge-augmented interpretable network for zero-shot stance detection on social media. IEEE Transactions on Computational Social Systems, 2024. <a href="https://ieeexplore.ieee.org/abstract/document/10537616"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
 
-- Guangning Xu, Michael K Ng, Yunming Ye, Xutao Li, Ge Song, Bowen Zhang, and **Zhichao Huang**. TLS-MWP: A Tensor-based Long- and Short-range Convolution for Multiple Weather Prediction. IEEE Transactions on Circuits and Systems for Video Technology, 2024. <a href="https://ieeexplore.ieee.org/document/10475377/"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a> <a href="hhttps://github.com/xuguangning1218/TLS_MWP"><i style="font-size: 20px;" class="fab fa-fw fa-github"></i></a>
+- Guangning Xu, Michael K Ng, Yunming Ye, Xutao Li, Ge Song, Bowen Zhang, and **Zhichao Huang**. TLS-MWP: A Tensor-based Long- and Short-range Convolution for Multiple Weather Prediction. IEEE Transactions on Circuits and Systems for Video Technology, 2024. <a href="https://ieeexplore.ieee.org/document/10475377/"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a> <a href="https://github.com/xuguangning1218/TLS_MWP"><i style="font-size: 20px;" class="fab fa-fw fa-github"></i></a>
 
 - Xuebo Cheng, Xiaohui Huang, **Zhichao Huang**, Nan Jiang. An Offline-to-Online Reinforcement Learning Approach Based on Multi-action Evaluation with Policy Extension.Applied Intelligence, 2024. <a href="https://link.springer.com/article/10.1007/s10489-024-05806-2"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a> 
 
